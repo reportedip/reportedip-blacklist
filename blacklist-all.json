@@ -1,19 +1,19 @@
 {
     "meta": {
-        "exportVersion": "v2026.12.26.051123",
-        "generatedAt": "2026-12-26T05:11:23+00:00",
+        "exportVersion": "v2026.12.26.051316",
+        "generatedAt": "2026-12-26T05:13:16+00:00",
         "source": "ReportedIP Service",
-        "totalIPs": 12161,
-        "dynamicCount": 12161,
+        "totalIPs": 12158,
+        "dynamicCount": 12158,
         "thematicStats": {
             "spam": 1026,
             "brute-force": 4678,
-            "cms-login": 11001,
-            "web-attacks": 10359,
-            "malware": 4816,
+            "cms-login": 10998,
+            "web-attacks": 10356,
+            "malware": 4815,
             "ddos": 597,
             "fraud": 905,
-            "infrastructure": 3958,
+            "infrastructure": 3957,
             "apt": 2602
         }
     },
@@ -2677,7 +2677,7 @@
         },
         {
             "ip": "8.211.37.42",
-            "confidence": 77,
+            "confidence": 75,
             "categories": [
                 15,
                 20,
@@ -8394,7 +8394,7 @@
         },
         {
             "ip": "20.118.203.173",
-            "confidence": 83,
+            "confidence": 80,
             "categories": [
                 15,
                 14,
@@ -9702,7 +9702,7 @@
         },
         {
             "ip": "20.169.85.75",
-            "confidence": 84,
+            "confidence": 90,
             "categories": [
                 14,
                 15,
@@ -14637,7 +14637,7 @@
         },
         {
             "ip": "34.94.223.248",
-            "confidence": 79,
+            "confidence": 78,
             "categories": [
                 16,
                 21,
@@ -20005,15 +20005,6 @@
             "categories": [
                 15,
                 20,
-                61
-            ],
-            "source": "dynamic"
-        },
-        {
-            "ip": "35.203.211.146",
-            "confidence": 75,
-            "categories": [
-                15,
                 61
             ],
             "source": "dynamic"
@@ -31369,7 +31360,7 @@
         },
         {
             "ip": "37.77.108.185",
-            "confidence": 95,
+            "confidence": 96,
             "categories": [
                 15,
                 18,
@@ -31488,7 +31479,7 @@
         },
         {
             "ip": "37.204.209.136",
-            "confidence": 88,
+            "confidence": 87,
             "categories": [
                 15,
                 20,
@@ -36314,7 +36305,7 @@
         },
         {
             "ip": "43.134.49.202",
-            "confidence": 80,
+            "confidence": 79,
             "categories": [
                 15,
                 20,
@@ -39738,7 +39729,7 @@
         },
         {
             "ip": "43.245.98.60",
-            "confidence": 84,
+            "confidence": 83,
             "categories": [
                 18,
                 22
@@ -41144,7 +41135,7 @@
         },
         {
             "ip": "45.94.31.56",
-            "confidence": 84,
+            "confidence": 82,
             "categories": [
                 19,
                 21,
@@ -47834,7 +47825,7 @@
         },
         {
             "ip": "47.128.35.248",
-            "confidence": 89,
+            "confidence": 88,
             "categories": [
                 19,
                 48,
@@ -49997,7 +49988,7 @@
         },
         {
             "ip": "49.51.183.84",
-            "confidence": 82,
+            "confidence": 81,
             "categories": [
                 14,
                 15,
@@ -51039,18 +51030,6 @@
                 14,
                 15,
                 20,
-                61
-            ],
-            "source": "dynamic"
-        },
-        {
-            "ip": "52.165.88.167",
-            "confidence": 77,
-            "categories": [
-                14,
-                15,
-                19,
-                21,
                 61
             ],
             "source": "dynamic"
@@ -63444,7 +63423,7 @@
         },
         {
             "ip": "77.239.124.62",
-            "confidence": 87,
+            "confidence": 86,
             "categories": [
                 15,
                 22,
@@ -64210,7 +64189,7 @@
         },
         {
             "ip": "77.239.124.242",
-            "confidence": 80,
+            "confidence": 79,
             "categories": [
                 15,
                 22,
@@ -65055,7 +65034,7 @@
         },
         {
             "ip": "80.87.206.131",
-            "confidence": 87,
+            "confidence": 86,
             "categories": [
                 14,
                 15,
@@ -65601,7 +65580,7 @@
         },
         {
             "ip": "81.71.68.89",
-            "confidence": 82,
+            "confidence": 81,
             "categories": [
                 15,
                 21,
@@ -77404,16 +77383,6 @@
             "source": "dynamic"
         },
         {
-            "ip": "94.231.206.111",
-            "confidence": 77,
-            "categories": [
-                15,
-                20,
-                61
-            ],
-            "source": "dynamic"
-        },
-        {
             "ip": "94.231.206.128",
             "confidence": 77,
             "categories": [
@@ -85407,7 +85376,7 @@
         },
         {
             "ip": "109.95.33.211",
-            "confidence": 78,
+            "confidence": 77,
             "categories": [
                 15,
                 18,
@@ -87762,7 +87731,7 @@
         },
         {
             "ip": "117.50.51.119",
-            "confidence": 79,
+            "confidence": 78,
             "categories": [
                 15,
                 20,
@@ -93474,7 +93443,7 @@
         },
         {
             "ip": "143.20.185.77",
-            "confidence": 88,
+            "confidence": 84,
             "categories": [
                 14,
                 15,
@@ -103285,7 +103254,7 @@
         },
         {
             "ip": "161.193.4.106",
-            "confidence": 79,
+            "confidence": 78,
             "categories": [
                 15,
                 16,
@@ -110247,7 +110216,7 @@
         },
         {
             "ip": "172.212.203.134",
-            "confidence": 86,
+            "confidence": 84,
             "categories": [
                 14,
                 15,
@@ -119543,7 +119512,7 @@
         },
         {
             "ip": "187.40.232.128",
-            "confidence": 85,
+            "confidence": 83,
             "categories": [
                 18,
                 21,
@@ -124661,7 +124630,7 @@
         },
         {
             "ip": "194.5.82.144",
-            "confidence": 78,
+            "confidence": 79,
             "categories": [
                 19,
                 21,
@@ -129849,7 +129818,7 @@
         },
         {
             "ip": "198.235.24.58",
-            "confidence": 81,
+            "confidence": 80,
             "categories": [
                 15,
                 20,
@@ -136241,7 +136210,7 @@
         },
         {
             "ip": "205.210.31.150",
-            "confidence": 77,
+            "confidence": 76,
             "categories": [
                 15,
                 20,

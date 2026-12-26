@@ -10,7 +10,7 @@
 #            API       https://reportedip.com/products/api/
 #
 # Generated: 2026-12-26
-# Total IPs: 12161
+# Total IPs: 12158
 #
 
 <RequireAll>
@@ -1773,7 +1773,6 @@
     Require not ip 35.203.211.141
     Require not ip 35.203.211.142
     Require not ip 35.203.211.145
-    Require not ip 35.203.211.146
     Require not ip 35.203.211.151
     Require not ip 35.203.211.156
     Require not ip 35.203.211.158
@@ -4368,7 +4367,6 @@
     Require not ip 52.165.83.18
     Require not ip 52.165.83.60
     Require not ip 52.165.88.73
-    Require not ip 52.165.88.167
     Require not ip 52.168.141.47
     Require not ip 52.172.177.191
     Require not ip 52.173.67.116
@@ -6453,7 +6451,6 @@
     Require not ip 94.231.206.13
     Require not ip 94.231.206.15
     Require not ip 94.231.206.109
-    Require not ip 94.231.206.111
     Require not ip 94.231.206.128
     Require not ip 94.231.206.130
     Require not ip 94.231.206.131
